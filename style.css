@@ -1,0 +1,105 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    background-color: #0b1230;
+    color: #fff;
+    padding: 20px;
+}
+.logo {
+  display: inline-block;
+}
+.logo span{
+    color: #4c5cff;
+}
+.menu{
+    display: inline-block;
+    margin-left: 350px;
+}
+
+.menu li{
+    display: inline;
+    color: #fff;
+    margin-left: 25px;
+    font-size: 17px;
+}
+.menu li :hover{
+    color: #4c5cff;
+}
+.btn0 {
+  margin-left: 60px;
+  background-color: #4c5cff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 20px;
+  font-size: 15px;
+}
+.btn0:hover {
+  background-color: #2d3eff;
+}
+main{
+    background-color: #E0E5F9;
+    padding: 65px;
+}
+div h1{
+    color: #0b1230;
+    font-weight: 800;
+    font-size: 50px;
+    letter-spacing: 1px;
+}
+div h2{
+  color: #2d3eff;
+  letter-spacing: 2px;
+  font-size: 15px;
+  font-weight: 800px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.btn1 {
+  margin-left: 40px;
+  margin-top: 60px;
+  background-color: #4c5cff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 20px;
+  font-size: 15px;
+}
+.btn1:hover {
+  background-color: #2d3eff;
+}
+.btn2{
+  margin-top: 60px;
+  margin-left: 20px;
+  background-color: #E0E5F9;
+  color:#2d3eff ;
+  padding: 12px 25px;
+  border-radius:20px;
+  font-size: 15px;
+}
+.btn2:hover {
+  background-color: #2d3eff;
+  color: #fff;
+}
